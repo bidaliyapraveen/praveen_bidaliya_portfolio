@@ -154,6 +154,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .prin h3{font-size:22px;font-weight:600;letter-spacing:-.025em;line-height:1.15;margin-top:auto}
 .prin p{font-size:15px;color:var(--mu)}
 
+
+/* ventures */
+.ven{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ven article{padding:28px;border-radius:28px;display:flex;flex-direction:column;gap:12px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.ven article:hover{transform:translateY(-4px)}
+.ven .vh{display:flex;align-items:center;gap:14px}
+.ven .mono{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font:600 20px/1 var(--display);color:#fff;flex:none;box-shadow:0 12px 24px -14px rgba(27,107,255,.8)}
+.ven h3{font-size:22px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.ven .vrole{font-size:14px;line-height:1.35;color:var(--mu);margin-top:3px}
+.ven ul{margin:4px 0 0;padding-left:20px;display:grid;gap:6px;color:var(--mu);font-size:15.5px;line-height:1.5}
+.ven li::marker{color:#1B6BFF}
+.ven .learn{margin-top:auto;padding-top:14px;border-top:1px solid var(--hair);font-size:15px;line-height:1.5;color:var(--ink,#111316)}
+.ven .learn b{color:#1B6BFF;font-weight:600}
+.ven-note{max-width:720px;margin:28px auto 0;text-align:center;font-size:17px;line-height:1.6;color:var(--mu)}
+@media (max-width:760px){.ven{grid-template-columns:minmax(0,1fr)}.ven article{padding:22px}}
 /* experience */
 .exp{padding:10px 30px}
 .exp b{font:500 21px/1.2 var(--display);letter-spacing:-.02em}
@@ -371,6 +386,25 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
   <section class="sec" id="experience">
     <div class="sh rv"><p>Experience</p><h2>Where I've shipped.</h2></div>
     <div class="exp glass rv"><div class="row" tabindex="0" aria-label="Airtel: Lead product designer, 2022 — now"><div class="hd"><b>Airtel</b><span>Lead product designer</span><em>2022 — now</em><i aria-hidden="true">+</i></div><div class="bd"><div><ul><li>Lead design for postpaid, broadband and Airtel Black in the Airtel Thanks app.</li><li>Redesigned the bill so every charge is clear, aimed at cutting 4.5 lakh monthly billing calls.</li><li>Built an AI-assisted incentive platform that cuts scheme setup from days to minutes.</li><li>Designed a unified workspace that gives care advisors full customer context in one place.</li><li>Grew the design system with reusable components and patterns.</li></ul></div></div></div><div class="row" tabindex="0" aria-label="Jubilant FoodWorks: Sr. product designer, 2021 — 22"><div class="hd"><b>Jubilant FoodWorks</b><span>Sr. product designer</span><em>2021 — 22</em><i aria-hidden="true">+</i></div><div class="bd"><div><ul><li>Redesigned the Domino's app checkout around real payment data, cutting clicks to pay from 4 to 3.</li><li>Ordered payment options by real usage, with the last-used method first.</li><li>Showed the total and offers on the pay button, so there are no surprises.</li><li>Designed every payment state, from declines and timeouts to success.</li></ul></div></div></div><div class="row" tabindex="0" aria-label="Builder.ai: Product designer, 2019 — 21"><div class="hd"><b>Builder.ai</b><span>Product designer</span><em>2019 — 21</em><i aria-hidden="true">+</i></div><div class="bd"><div><ul><li>Designed web and mobile products for customers building software on Builder.ai.</li><li>Worked on onboarding, project setup and delivery tracking flows.</li><li>Designed dashboards that make complex project status easy to read.</li><li>Created reusable templates and components that sped up delivery.</li></ul></div></div></div><div class="row" tabindex="0" aria-label="Infoedge: Product designer, 2014 — 19"><div class="hd"><b>Infoedge</b><span>Product designer</span><em>2014 — 19</em><i aria-hidden="true">+</i></div><div class="bd"><div><ul><li>Designed for Shiksha.com, Infoedge's college discovery platform.</li><li>Worked on college search, course pages and comparison tools.</li><li>Improved the mobile web experience as more students moved to phones.</li><li>Used analytics and feedback to refine high-traffic pages.</li></ul></div></div></div></div>
+  </section>
+
+  <section class="sec" id="ventures">
+    <div class="sh rv"><p>Ventures</p><h2>Built from zero.</h2></div>
+    <div class="ven">
+      <article class="glass rv"><div class="vh"><span class="mono" style="background:linear-gradient(160deg,#4C8DFF,#1B6BFF)">L</span><div><h3>Lucen Design Services</h3><p class="vrole">Founder · Design studio</p></div></div>
+        <ul><li>Founded and ran a design studio serving national and international brands.</li><li>Owned everything from winning clients and scoping work to delivering brand, web and product design.</li></ul>
+        <p class="learn"><b>What it taught me:</b> selling design in business terms, and keeping quality high when time and budget are tight.</p></article>
+      <article class="glass rv"><div class="vh"><span class="mono" style="background:linear-gradient(160deg,#F28AB2,#C2417A)">M</span><div><h3>Maleini</h3><p class="vrole">Founding member · Women's custom clothing</p></div></div>
+        <ul><li>Joined as a founding member and helped build, from day one, a direct-to-customer brand selling custom-made women's clothing in Indian patterns.</li><li>Shaped the brand, the online store and the custom-order experience, from choosing a pattern to delivery.</li></ul>
+        <p class="learn"><b>What it taught me:</b> personalisation only works when ordering feels simple, and operations matter as much as the storefront.</p></article>
+      <article class="glass rv"><div class="vh"><span class="mono" style="background:linear-gradient(160deg,#5CC9A7,#1E8C6E)">B</span><div><h3>Boutique stays</h3><p class="vrole">Founder · Hospitality</p></div></div>
+        <ul><li>Ran a BnB stay business end to end: listings, pricing, bookings and guest experience.</li><li>Looked after every guest touchpoint, from the first message to check-out and the review.</li></ul>
+        <p class="learn"><b>What it taught me:</b> hospitality is service design in real life; every small touchpoint shows up in the reviews.</p></article>
+      <article class="glass rv"><div class="vh"><span class="mono" style="background:linear-gradient(160deg,#FFB547,#E07B00)">G</span><div><h3>Glintler</h3><p class="vrole">Founding member · Marketing content tool</p></div></div>
+        <ul><li>Joined as a founding member and helped build, from zero, a template-based tool that lets businesses create on-brand marketing content in minutes.</li><li>Worked with the founder to take it from idea to product: template system, editor experience and onboarding.</li></ul>
+        <p class="learn"><b>What it taught me:</b> how to validate demand, scope an MVP, and why getting it to users matters as much as the design.</p></article>
+    </div>
+    <p class="ven-note rv">Building my own ventures taught me to think like an owner: customers, costs and trade-offs, not just screens. I bring that mindset to every product team I join.</p>
   </section>
 
   <section class="contact glass rv" id="contact">
